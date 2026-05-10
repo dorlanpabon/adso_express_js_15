@@ -1,0 +1,14 @@
+{
+  "name": "adso_express_js_15",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Juan Camilo Pabon <camilopa1998@hotmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
